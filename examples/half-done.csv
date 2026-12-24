@@ -1,0 +1,13 @@
+n,question,grade,my_answer,test_date,record
+1,Where does the stop live?,tested,rests at the broker,2026-01-12,logs/kill-process.txt
+2,Price already past the stop when it is placed?,designed,"there is a rule, not run yet",,
+3,Stop rejected or never seen working?,designed,an alert,,
+4,Network drop or a login somewhere else?,unknown,,,
+5,Fresh read after a reconnect?,tested,positions and orders are read first,2026-01-13,logs/reconnect.txt
+6,An order whose fate was never seen?,unknown,,,
+7,"Owner can stop everything, in any state?",tested,one file stops it,,
+8,Owner trades by hand in the same account?,unknown,,,
+9,"Who changes a limit, and is it recorded?",unknown,,,
+10,"Order, signal, time and fill in one record?",designed,one table,,
+11,Account numbers and credentials kept out of the logs?,unknown,,,
+12,Every answer tested on paper with the failure made to happen?,unknown,,,
