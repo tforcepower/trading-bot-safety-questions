@@ -52,6 +52,14 @@ Python 3.9 or newer, no other packages. The tool counts, lists what is missing, 
 
 `templates/failure-test.md` is a one-page plan for one test: what you break, what you expect, written down before you break it, and what the record shows afterwards. Use a paper account. Pull the network, kill the process, log in from another device.
 
+## See four things break
+
+```
+python3 examples/toy_bot.py
+```
+
+An invented broker, invented prices and two bots with the same strategy. The program is killed, the stop is rejected, the answer to an order is lost, the owner closes the position by phone. Read the two results of each test.
+
 ## What is in this repository
 
 | Path | What it is |
@@ -60,11 +68,13 @@ Python 3.9 or newer, no other packages. The tool counts, lists what is missing, 
 | `templates/failure-test.md` | The plan for one failure test |
 | `tools/grade.py` | Counts your answers and shows the gaps |
 | `examples/half-done.csv` | A made-up sheet that is not ready |
+| `examples/toy_bot.py` | A toy with an invented broker: four things break, once with a careless bot and once with a careful one |
 | `tests/` | `python3 -m unittest discover tests` |
 
 ## Limits
 
 - Twelve questions are a start, not a complete safety review.
+- The toy fills every order at once and knows no real market. It shows how a program fails, not what to trade.
 - Paper fills are simulated. Real fills, delays and rejections differ.
 - "12 of 12 tested" means that you looked. It does not mean that the program is safe, and it says nothing about profit.
 
