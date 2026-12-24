@@ -1,0 +1,13 @@
+n,question,grade,my_answer,test_date,record
+1,Where does the stop live?,unknown,,,
+2,Price already past the stop when it is placed?,unknown,,,
+3,Stop rejected or never seen working?,unknown,,,
+4,Network drop or a login somewhere else?,unknown,,,
+5,Fresh read after a reconnect?,unknown,,,
+6,An order whose fate was never seen?,unknown,,,
+7,"Owner can stop everything, in any state?",unknown,,,
+8,Owner trades by hand in the same account?,unknown,,,
+9,"Who changes a limit, and is it recorded?",unknown,,,
+10,"Order, signal, time and fill in one record?",unknown,,,
+11,Account numbers and credentials kept out of the logs?,unknown,,,
+12,Every answer tested on paper with the failure made to happen?,unknown,,,
